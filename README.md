@@ -1,61 +1,15 @@
-<div align="center">
+## Hi, I'm 50bvd
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0d1117,100:1f6feb&text=50bvd&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=System%20Administrator%20%C2%B7%20Linux%20%C2%B7%20Windows%20Server%20%C2%B7%20Docker&descSize=16&descAlignY=60" alt="50bvd" width="100%" />
+System administrator based in France. I run Linux and Windows infrastructure, virtualize it, containerize what I can and automate the rest.
 
-</div>
-
-<br />
-
-I keep infrastructure running and try to make it run itself — containerized services, monitoring, and scripts that replace repetitive manual work. Based in France 🇫🇷
-
-<br />
-
-### Toolbox
-
-<p>
-  <sub><b>Systems &amp; infrastructure</b></sub><br />
-  <img src="toolbox-systems.svg" alt="Linux, Windows, VMware, Docker, Oracle" />
-</p>
-
-<p>
-  <sub><b>Languages</b></sub><br />
-  <img src="toolbox-languages.svg" alt="Bash, PowerShell, JavaScript, TypeScript, C, C#, Ruby, Perl, Assembly" />
-</p>
-
-<p>
-  <sub><b>Tooling &amp; CI</b></sub><br />
-  <img src="toolbox-tooling.svg" alt="Git, GitHub, GitHub Actions" />
-</p>
-
-<br />
-<br />
+<img src="toolbox.svg" alt="Linux, Windows, VMware, Docker, Oracle, Rust, C#, JavaScript, C, Bash, Ruby, Perl, Assembly" />
 
 ### Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🟢 <a href="https://github.com/50bvd/mmi3g-green-menu-activator">MMI 3G Green Menu</a></h4>
-      <sub>Enables the hidden Green Engineering Menu on Audi MMI 3G units from an SD card, with verified backups and a one-file rollback.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🖥️ <a href="https://github.com/50bvd/jekyll-infops-theme">jekyll-infops-theme</a></h4>
-      <sub>Jekyll theme for DevOps &amp; SysOps blogs: CRT-style terminal, dark/light mode, search and Docker-ready setup.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🔐 <a href="https://github.com/50bvd/clipboardfilter">ClipboardFilter</a></h4>
-      <sub>Secure clipboard filtering tool working across multiple systems.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🔑 <a href="https://github.com/50bvd/kmsact">KMSAct</a></h4>
-      <sub>Windows / Office activation tool.</sub>
-    </td>
-  </tr>
-</table>
-
-<br />
+- **[MMI 3G Green Menu](https://github.com/50bvd/mmi3g-green-menu-activator)** — enables the hidden engineering menu on Audi MMI 3G units from an SD card, with verified backups and rollback.
+- **[jekyll-infops-theme](https://github.com/50bvd/jekyll-infops-theme)** — Jekyll theme for DevOps &amp; SysOps blogs, with a CRT-style terminal, dark/light mode and Docker setup.
+- **[ClipboardFilter](https://github.com/50bvd/clipboardfilter)** — secure clipboard filtering tool working across multiple systems.
+- **[KMSAct](https://github.com/50bvd/kmsact)** — Windows / Office activation tool.
 
 ### Languages
 
@@ -64,11 +18,3 @@ I keep infrastructure running and try to make it run itself — containerized se
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/50bvd/50bvd/main/languages-chart-light.svg" />
   <img src="https://raw.githubusercontent.com/50bvd/50bvd/main/languages-chart.svg" alt="Most used languages" width="100%" />
 </picture>
-
-<details>
-<summary><b>More GitHub metrics</b></summary>
-<br />
-<img src="https://raw.githubusercontent.com/50bvd/50bvd/main/github-metrics.svg" alt="GitHub metrics" />
-</details>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:1f6feb,100:0d1117&section=footer" alt="" width="100%" />
