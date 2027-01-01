@@ -5,10 +5,10 @@
   <rect x="0.5" y="0.5" width="839" height="151" rx="10" fill="#ffffff" stroke="#d0d7de" />
   <text x="24" y="36" font-size="15" font-weight="600" fill="#1f2328">Most used languages</text>
   <rect x="24" y="58" width="792" height="10" rx="5" fill="#eaeef2" />
-  <g clip-path="url(#bar)"><rect x="24.00" y="58" width="365.92" height="10" fill="#f1e05a" /><rect x="391.92" y="58" width="194.06" height="10" fill="#dea584" /><rect x="587.98" y="58" width="83.01" height="10" fill="#178600" /><rect x="672.99" y="58" width="52.97" height="10" fill="#89e051" /><rect x="727.96" y="58" width="28.58" height="10" fill="#a371f7" /><rect x="758.54" y="58" width="27.27" height="10" fill="#f85149" /><rect x="787.81" y="58" width="21.32" height="10" fill="#555555" /><rect x="811.13" y="58" width="4.87" height="10" fill="#8b949e" /></g>
+  <g clip-path="url(#bar)"><rect x="24.00" y="58" width="365.65" height="10" fill="#f1e05a" /><rect x="391.65" y="58" width="194.18" height="10" fill="#dea584" /><rect x="587.83" y="58" width="83.07" height="10" fill="#178600" /><rect x="672.90" y="58" width="53.01" height="10" fill="#89e051" /><rect x="727.90" y="58" width="28.60" height="10" fill="#a371f7" /><rect x="758.51" y="58" width="27.28" height="10" fill="#f85149" /><rect x="787.79" y="58" width="21.33" height="10" fill="#555555" /><rect x="811.12" y="58" width="4.88" height="10" fill="#8b949e" /></g>
   <g>
     <circle cx="29.0" cy="98" r="5" fill="#f1e05a" />
-    <text x="42.0" y="102" font-size="13" fill="#1f2328">JavaScript <tspan fill="#656d76">46.5%</tspan></text>
+    <text x="42.0" y="102" font-size="13" fill="#1f2328">JavaScript <tspan fill="#656d76">46.4%</tspan></text>
     <circle cx="227.0" cy="98" r="5" fill="#dea584" />
     <text x="240.0" y="102" font-size="13" fill="#1f2328">Rust <tspan fill="#656d76">24.8%</tspan></text>
     <circle cx="425.0" cy="98" r="5" fill="#178600" />
