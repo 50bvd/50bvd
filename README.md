@@ -1,15 +1,43 @@
-## Hi, I'm 50bvd
+<img src="header.svg" alt="50bvd — System Administrator" width="100%" />
 
-System administrator based in France. I run Linux and Windows infrastructure, virtualize it, containerize what I can and automate the rest.
+I keep infrastructure running and try to make it run itself — virtualized and containerized services, monitoring, and scripts that replace repetitive manual work. Based in France 🇫🇷
 
-<img src="toolbox.svg" alt="Linux, Windows, VMware, Docker, Oracle, Rust, C#, JavaScript, C, Bash, Ruby, Perl, Assembly" />
+### Toolbox
+
+<p>
+  <sub><b>Systems &amp; infrastructure</b></sub><br />
+  <img src="toolbox-systems.svg" alt="Linux, Windows, VMware, Docker, Oracle" />
+</p>
+
+<p>
+  <sub><b>Languages</b></sub><br />
+  <img src="toolbox-languages.svg" alt="Rust, C#, JavaScript, C, Bash, Ruby, Perl, Assembly" />
+</p>
 
 ### Projects
 
-- **[MMI 3G Green Menu](https://github.com/50bvd/mmi3g-green-menu-activator)** — enables the hidden engineering menu on Audi MMI 3G units from an SD card, with verified backups and rollback.
-- **[jekyll-infops-theme](https://github.com/50bvd/jekyll-infops-theme)** — Jekyll theme for DevOps &amp; SysOps blogs, with a CRT-style terminal, dark/light mode and Docker setup.
-- **[ClipboardFilter](https://github.com/50bvd/clipboardfilter)** — secure clipboard filtering tool working across multiple systems.
-- **[KMSAct](https://github.com/50bvd/kmsact)** — Windows / Office activation tool.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🟢 <a href="https://github.com/50bvd/mmi3g-green-menu-activator">MMI 3G Green Menu</a></h4>
+      <sub>Enables the hidden engineering menu on Audi MMI 3G units from an SD card, with verified backups and rollback.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🖥️ <a href="https://github.com/50bvd/jekyll-infops-theme">jekyll-infops-theme</a></h4>
+      <sub>Jekyll theme for DevOps &amp; SysOps blogs: CRT-style terminal, dark/light mode and Docker setup.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🔐 <a href="https://github.com/50bvd/clipboardfilter">ClipboardFilter</a></h4>
+      <sub>Secure clipboard filtering tool working across multiple systems.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🔑 <a href="https://github.com/50bvd/kmsact">KMSAct</a></h4>
+      <sub>Windows / Office activation tool.</sub>
+    </td>
+  </tr>
+</table>
 
 ### Languages
 
