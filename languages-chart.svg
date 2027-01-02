@@ -5,23 +5,23 @@
   <rect x="0.5" y="0.5" width="839" height="151" rx="10" fill="#0d1117" stroke="#30363d" />
   <text x="24" y="36" font-size="15" font-weight="600" fill="#e6edf3">Most used languages</text>
   <rect x="24" y="58" width="792" height="10" rx="5" fill="#21262d" />
-  <g clip-path="url(#bar)"><rect x="24.00" y="58" width="365.65" height="10" fill="#f1e05a" /><rect x="391.65" y="58" width="194.18" height="10" fill="#dea584" /><rect x="587.83" y="58" width="83.07" height="10" fill="#178600" /><rect x="672.90" y="58" width="53.01" height="10" fill="#89e051" /><rect x="727.90" y="58" width="28.60" height="10" fill="#a371f7" /><rect x="758.51" y="58" width="27.28" height="10" fill="#f85149" /><rect x="787.79" y="58" width="21.33" height="10" fill="#555555" /><rect x="811.12" y="58" width="4.88" height="10" fill="#8b949e" /></g>
+  <g clip-path="url(#bar)"><rect x="24.00" y="58" width="303.48" height="10" fill="#dea584" /><rect x="329.48" y="58" width="232.31" height="10" fill="#f1e05a" /><rect x="563.79" y="58" width="100.28" height="10" fill="#178600" /><rect x="666.07" y="58" width="49.33" height="10" fill="#89e051" /><rect x="717.41" y="58" width="47.79" height="10" fill="#f85149" /><rect x="767.20" y="58" width="23.01" height="10" fill="#a371f7" /><rect x="792.21" y="58" width="17.68" height="10" fill="#555555" /><rect x="811.89" y="58" width="4.11" height="10" fill="#8b949e" /></g>
   <g>
-    <circle cx="29.0" cy="98" r="5" fill="#f1e05a" />
-    <text x="42.0" y="102" font-size="13" fill="#c9d1d9">JavaScript <tspan fill="#8b949e">46.4%</tspan></text>
-    <circle cx="227.0" cy="98" r="5" fill="#dea584" />
-    <text x="240.0" y="102" font-size="13" fill="#c9d1d9">Rust <tspan fill="#8b949e">24.8%</tspan></text>
+    <circle cx="29.0" cy="98" r="5" fill="#dea584" />
+    <text x="42.0" y="102" font-size="13" fill="#c9d1d9">Rust <tspan fill="#8b949e">38.6%</tspan></text>
+    <circle cx="227.0" cy="98" r="5" fill="#f1e05a" />
+    <text x="240.0" y="102" font-size="13" fill="#c9d1d9">JavaScript <tspan fill="#8b949e">29.6%</tspan></text>
     <circle cx="425.0" cy="98" r="5" fill="#178600" />
-    <text x="438.0" y="102" font-size="13" fill="#c9d1d9">C# <tspan fill="#8b949e">10.7%</tspan></text>
+    <text x="438.0" y="102" font-size="13" fill="#c9d1d9">C# <tspan fill="#8b949e">12.9%</tspan></text>
     <circle cx="623.0" cy="98" r="5" fill="#89e051" />
-    <text x="636.0" y="102" font-size="13" fill="#c9d1d9">Shell <tspan fill="#8b949e">6.9%</tspan></text>
-    <circle cx="29.0" cy="124" r="5" fill="#a371f7" />
-    <text x="42.0" y="128" font-size="13" fill="#c9d1d9">Python <tspan fill="#8b949e">3.9%</tspan></text>
-    <circle cx="227.0" cy="124" r="5" fill="#f85149" />
-    <text x="240.0" y="128" font-size="13" fill="#c9d1d9">Ruby <tspan fill="#8b949e">3.7%</tspan></text>
+    <text x="636.0" y="102" font-size="13" fill="#c9d1d9">Shell <tspan fill="#8b949e">6.5%</tspan></text>
+    <circle cx="29.0" cy="124" r="5" fill="#f85149" />
+    <text x="42.0" y="128" font-size="13" fill="#c9d1d9">Ruby <tspan fill="#8b949e">6.3%</tspan></text>
+    <circle cx="227.0" cy="124" r="5" fill="#a371f7" />
+    <text x="240.0" y="128" font-size="13" fill="#c9d1d9">Python <tspan fill="#8b949e">3.2%</tspan></text>
     <circle cx="425.0" cy="124" r="5" fill="#555555" />
-    <text x="438.0" y="128" font-size="13" fill="#c9d1d9">C <tspan fill="#8b949e">2.9%</tspan></text>
+    <text x="438.0" y="128" font-size="13" fill="#c9d1d9">C <tspan fill="#8b949e">2.5%</tspan></text>
     <circle cx="623.0" cy="124" r="5" fill="#8b949e" />
-    <text x="636.0" y="128" font-size="13" fill="#c9d1d9">Other <tspan fill="#8b949e">0.6%</tspan></text>
+    <text x="636.0" y="128" font-size="13" fill="#c9d1d9">Other <tspan fill="#8b949e">0.5%</tspan></text>
   </g>
 </svg>
